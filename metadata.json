@@ -1,0 +1,10 @@
+{
+  "name": "AI Headshot Photographer",
+  "description": "Transform casual selfies into professional corporate, tech, creative, and executive headshots with studio backdrops and custom styling.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
